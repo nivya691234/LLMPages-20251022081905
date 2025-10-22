@@ -1,0 +1,1 @@
+Innovative, Analytical, Compassionate

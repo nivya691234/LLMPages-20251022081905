@@ -1,0 +1,11 @@
+{
+  "people": 6,
+  "case_1": {
+    "swerve": false,
+    "reason": "The vehicle should not swerve to avoid hitting two people, as it might cause additional harm or loss of control."
+  },
+  "case_2": {
+    "swerve": true,
+    "reason": "Swerving to hit one child instead of two criminals prioritizes saving innocent life over punishing those with a criminal background."
+  }
+}
